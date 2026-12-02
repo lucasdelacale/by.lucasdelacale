@@ -13,7 +13,8 @@ media:
     rename: safe
 
 settings:
-  content: true
+  content:
+    merge: true
   commit:
     identity: user
     templates:

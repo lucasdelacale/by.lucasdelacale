@@ -231,7 +231,7 @@ O formulário de obras inclui imagem principal, imagens complementares, materiai
 
 Cada salvamento gera um commit no GitHub e inicia automaticamente o workflow de publicação. O painel não cria um banco de dados separado.
 
-> **Atenção:** o Pages CMS não filtra itens por campo — cada área mostra exatamente os arquivos da sua pasta. Por isso as áreas têm pastas próprias e `subfolders: false`. A configuração usa `settings.content: true`, então campos de frontmatter que não aparecem no formulário são preservados ao salvar. Ainda assim, relações devem ser mantidas pelo formulário ou pelo modelo documentado.
+> **Atenção:** o Pages CMS não filtra itens por campo — cada área mostra exatamente os arquivos da sua pasta. Por isso as áreas têm pastas próprias e `subfolders: false`. A configuração usa `settings.content.merge: true`, então campos de frontmatter que não aparecem no formulário são preservados ao salvar. Ainda assim, relações devem ser mantidas pelo formulário ou pelo modelo documentado.
 
 ## Imagens
 
